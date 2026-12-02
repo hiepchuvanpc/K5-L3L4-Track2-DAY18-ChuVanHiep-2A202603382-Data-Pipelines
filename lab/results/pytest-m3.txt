@@ -1,0 +1,15 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- F:\Vin AI\Lab 18 - track2\K5-L3L4-Track2-DAY18-ChuVanHiep-2A202603382-Data-Pipelines\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: F:\Vin AI\Lab 18 - track2\K5-L3L4-Track2-DAY18-ChuVanHiep-2A202603382-Data-Pipelines
+configfile: lab\config\pytest.ini
+collecting ... collected 15 items / 9 deselected / 6 selected
+
+lab/tests/autograder/test_lab.py::test_m1_cdc_captures_delete_tombstone_and_intermediate_hops PASSED [ 16%]
+lab/tests/autograder/test_lab.py::test_m3_crash_and_replay_merge_sink_matches_golden_checksum PASSED [ 33%]
+lab/tests/autograder/test_lab.py::test_m3_crash_and_replay_detects_append_sink_corruption PASSED [ 50%]
+lab/tests/test_edge_cases.py::test_tombstone_only_batch_does_not_crash_consumer PASSED [ 66%]
+lab/tests/test_edge_cases.py::test_multiple_crashes_still_match_golden_checksum PASSED [ 83%]
+lab/tests/test_edge_cases.py::test_append_control_isolates_replayed_rows PASSED [100%]
+
+======================= 6 passed, 9 deselected in 0.07s =======================
