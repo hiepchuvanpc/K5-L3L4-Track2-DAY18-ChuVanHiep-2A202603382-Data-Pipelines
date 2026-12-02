@@ -1,0 +1,4 @@
+Supplemental checks: 41/41 passed
+Code commit: 6d41c9a57edda782f05a4638fde8bd52344ce6e2
+Template SHA-256: 54d5fdc030fbc28b4bcc1a774846ed10eca3b4e9705d6739b7270ca6680f5bd0
+Evidence: lab/results/supplemental-proof.json

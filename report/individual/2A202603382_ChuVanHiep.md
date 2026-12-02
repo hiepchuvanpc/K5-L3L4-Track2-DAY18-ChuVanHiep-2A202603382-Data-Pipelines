@@ -1,15 +1,16 @@
 # Báo cáo cá nhân — Lab 18
 
-Đổi tên thành MSSV_HoTen.md. Thay hướng dẫn bằng phần trình bày của bạn; không dùng AI viết thay báo cáo hoặc tạo kết quả.
+Thông tin và bằng chứng đã được chuẩn bị. Học viên tự hoàn thiện các mục 2–7 bằng lời của mình trước khi nộp; bản này chưa phải báo cáo hoàn chỉnh.
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
-- Lớp:
-- Repo bài nộp:
-- Commit được nộp:
-- Python, hệ điều hành và phiên bản dependency thực tế:
+- Họ và tên: Chử Văn Hiệp
+- MSSV: 2A202603382
+- Lớp: L3L4
+- Repo bài nộp: https://github.com/hiepchuvanpc/K5-L3L4-Track2-DAY18-ChuVanHiep-2A202603382-Data-Pipelines
+- Commit code đã kiểm chứng: `6d41c9a57edda782f05a4638fde8bd52344ce6e2`
+- Commit được nộp: Học viên điền sau khi hoàn tất báo cáo và chốt bài.
+- Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.16; Windows 11 (10.0.26300); pytest 8.4.2 trong `.venv`. Chi tiết: [supplemental-proof.json](../../lab/results/supplemental-proof.json).
 
 ## 2. Tóm tắt cách làm
 

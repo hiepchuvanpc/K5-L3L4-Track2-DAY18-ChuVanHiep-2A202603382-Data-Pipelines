@@ -1,0 +1,193 @@
+{
+  "code_commit": "6d41c9a57edda782f05a4638fde8bd52344ce6e2",
+  "template_sha256": "54d5fdc030fbc28b4bcc1a774846ed10eca3b4e9705d6739b7270ca6680f5bd0",
+  "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]",
+  "pytest": "8.4.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "checks": {
+    "empty_batch_returns_zero": true,
+    "lsn_order_can_reverse_partition_offsets": true,
+    "consumer_processes_both_offsets": true,
+    "commits_max_offset_plus_one": true,
+    "latest_lsn_retained": true,
+    "committed_batch_not_reread": true,
+    "merge_tombstone_counts_for_crash": true,
+    "merge_tombstone_crash_has_no_commit": true,
+    "merge_tombstone_replay_commits": true,
+    "merge_tombstone_never_writes_sink": true,
+    "append_tombstone_counts_for_crash": true,
+    "append_tombstone_crash_has_no_commit": true,
+    "append_tombstone_replay_commits": true,
+    "append_tombstone_never_writes_sink": true,
+    "crash_2_matches_golden": true,
+    "crash_8_matches_golden": true,
+    "crash_14_matches_golden": true,
+    "crash_keeps_all_partition_offsets": true,
+    "crash_after_delete_has_no_deleted_row": true,
+    "replay_never_resurrects_deleted_key": true,
+    "crash_replay_sink_sha_matches_golden": true,
+    "replay_commit_is_final": true,
+    "unexpected_sink_input_error_propagates": true,
+    "failed_batch_does_not_commit": true,
+    "sink_write_precedes_offset_commit": true,
+    "merge_accepts_snapshot_read_op": true,
+    "append_accepts_snapshot_read_op": true,
+    "rollback_also_removes_wal": true,
+    "router_str_payload": true,
+    "router_dict_payload": true,
+    "m1_full_ordered_status_history": true,
+    "wal_equal_threshold_no_alert": true,
+    "wal_one_byte_above_threshold_alerts": true,
+    "wal_zero_noise_respects_input": true,
+    "v3_breaking_required_no_default_names_field_in_reason": true,
+    "v4_breaking_type_change_names_field_in_reason": true,
+    "rejected_schemas_do_not_increment_version": true,
+    "optional_new_field_allowed": true,
+    "default_key_presence_not_truthiness": true,
+    "seven_original_function_signatures_preserved": true,
+    "saved_m3_json_matches_current_code": true
+  },
+  "m1": {
+    "batch_shipment_ids": [
+      "LX-1001",
+      "LX-1002",
+      "LX-1003",
+      "LX-1004",
+      "LX-1005",
+      "LX-1006",
+      "LX-1007",
+      "LX-1008",
+      "LX-HOP-001"
+    ],
+    "batch_saw_delete": false,
+    "batch_saw_intermediate_failed": false,
+    "cdc_delete_events": [
+      {
+        "key": "LX-DEL-001",
+        "value": {
+          "op": "d",
+          "lsn": 14,
+          "ts_ms": 1764657900004,
+          "before": {
+            "cod_amount_vnd": 1500000,
+            "depot_id": "HN-CG",
+            "shipment_id": "LX-DEL-001",
+            "status": "CREATED",
+            "updated_at_ms": 1764657900000
+          },
+          "after": null,
+          "source": {
+            "db": "logix_ops",
+            "table": "cod_shipments"
+          }
+        }
+      }
+    ],
+    "tombstone_events": [
+      {
+        "key": "LX-DEL-001",
+        "value": null
+      }
+    ],
+    "cdc_hop_statuses": [
+      "CREATED",
+      "IN_TRANSIT",
+      "DELIVERY_FAILED",
+      "COD_COLLECTED"
+    ]
+  },
+  "m4": {
+    "lag_while_paused_bytes": 50918,
+    "alert_triggered": true,
+    "lag_after_heartbeat_bytes": 0,
+    "retained_wal_after_drop_bytes": 0
+  },
+  "m5": {
+    "v1_baseline": {
+      "compatible": true,
+      "registered_version": 1,
+      "breaking_fields": [],
+      "reasons": []
+    },
+    "v2_additive_with_default": {
+      "compatible": true,
+      "registered_version": 2,
+      "breaking_fields": [],
+      "reasons": []
+    },
+    "v3_breaking_required_no_default": {
+      "compatible": false,
+      "registered_version": null,
+      "breaking_fields": [
+        "customs_clearance_code"
+      ],
+      "reasons": [
+        "customs_clearance_code: new required field has no default for old data"
+      ]
+    },
+    "v4_breaking_type_change": {
+      "compatible": false,
+      "registered_version": null,
+      "breaking_fields": [
+        "cod_amount_vnd"
+      ],
+      "reasons": [
+        "cod_amount_vnd: type changed from 'int' to 'string'"
+      ]
+    }
+  },
+  "registry_versions_after_v1_v4": 2,
+  "additional_crash_proofs": {
+    "2": {
+      "golden_count": 5,
+      "golden_total_cod_vnd": 2650000,
+      "golden_sha256": "f5f296713454475e004e49ab7498628792136ceb80a7d33386b326610398fa56",
+      "merge_count": 5,
+      "merge_total_cod_vnd": 2650000,
+      "merge_sha256": "f5f296713454475e004e49ab7498628792136ceb80a7d33386b326610398fa56",
+      "merge_matches_golden": true,
+      "append_count": 14,
+      "append_total_cod_vnd": 9200000,
+      "append_sha256": "499d4ed17603c27bf359499a968c4466c8e0138dd80ff08d5bddd3ce3d002215",
+      "append_corrupted": true,
+      "append_baseline_count": 12,
+      "append_baseline_total_cod_vnd": 7850000,
+      "append_baseline_sha256": "36500a95a427a657bf933683aac3d732066c0058c726718eccfc95d3eb9b17a9",
+      "replay_extra_rows": 2
+    },
+    "8": {
+      "golden_count": 5,
+      "golden_total_cod_vnd": 2650000,
+      "golden_sha256": "f5f296713454475e004e49ab7498628792136ceb80a7d33386b326610398fa56",
+      "merge_count": 5,
+      "merge_total_cod_vnd": 2650000,
+      "merge_sha256": "f5f296713454475e004e49ab7498628792136ceb80a7d33386b326610398fa56",
+      "merge_matches_golden": true,
+      "append_count": 19,
+      "append_total_cod_vnd": 12700000,
+      "append_sha256": "6dabd541bf3de1394b41ef3dc154c2301e4cbbcf453e5eb0d5ed620484b7c219",
+      "append_corrupted": true,
+      "append_baseline_count": 12,
+      "append_baseline_total_cod_vnd": 7850000,
+      "append_baseline_sha256": "36500a95a427a657bf933683aac3d732066c0058c726718eccfc95d3eb9b17a9",
+      "replay_extra_rows": 7
+    },
+    "14": {
+      "golden_count": 5,
+      "golden_total_cod_vnd": 2650000,
+      "golden_sha256": "f5f296713454475e004e49ab7498628792136ceb80a7d33386b326610398fa56",
+      "merge_count": 5,
+      "merge_total_cod_vnd": 2650000,
+      "merge_sha256": "f5f296713454475e004e49ab7498628792136ceb80a7d33386b326610398fa56",
+      "merge_matches_golden": true,
+      "append_count": 24,
+      "append_total_cod_vnd": 15700000,
+      "append_sha256": "1811102816c46a98a4067a78af04bc3455d6c3c8cf025c019499a150640426e8",
+      "append_corrupted": true,
+      "append_baseline_count": 12,
+      "append_baseline_total_cod_vnd": 7850000,
+      "append_baseline_sha256": "36500a95a427a657bf933683aac3d732066c0058c726718eccfc95d3eb9b17a9",
+      "replay_extra_rows": 12
+    }
+  }
+}
