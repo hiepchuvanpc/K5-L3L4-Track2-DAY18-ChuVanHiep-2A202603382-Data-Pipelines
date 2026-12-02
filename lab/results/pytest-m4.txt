@@ -1,0 +1,10 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- F:\Vin AI\Lab 18 - track2\K5-L3L4-Track2-DAY18-ChuVanHiep-2A202603382-Data-Pipelines\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: F:\Vin AI\Lab 18 - track2\K5-L3L4-Track2-DAY18-ChuVanHiep-2A202603382-Data-Pipelines
+configfile: lab\config\pytest.ini
+collecting ... collected 10 items / 9 deselected / 1 selected
+
+lab/tests/autograder/test_lab.py::test_m4_slot_hygiene_alerts_on_wal_growth_and_recovers PASSED [100%]
+
+======================= 1 passed, 9 deselected in 0.05s =======================
